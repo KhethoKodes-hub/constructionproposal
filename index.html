@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Construction IT proposal · digital infrastructure</title>
+  <!-- Bootstrap 5 + icons + glassmorphism style -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- Font Awesome 6 (free) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    body {
+      background: linear-gradient(145deg, #f0f9ff 0%, #ffffff 70%, #dbeafe 100%);
+      font-family: 'Segoe UI', Roboto, system-ui, sans-serif;
+    }
+    .glass-card {
+      background: rgba(255, 255, 255, 0.4);
+      backdrop-filter: blur(10px);
+      -webkit-backdrop-filter: blur(10px);
+      border: 1px solid rgba(255,255,255,0.6);
+      border-radius: 32px;
+      box-shadow: 0 20px 40px -12px rgba(0,20,60,0.25);
+      transition: transform 0.2s ease;
+    }
+    .glass-card:hover {
+      transform: scale(1.01);
+      background: rgba(255, 255, 255, 0.5);
+    }
+    .hero-img-wrapper {
+      height: 220px;
+      overflow: hidden;
+      border-radius: 28px 28px 0 0;
+      background: #0b2b4f;
+    }
+    .hero-img-wrapper img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      opacity: 0.9;
+      transition: opacity 0.4s;
+    }
+    .hero-img-wrapper img:hover {
+      opacity: 1;
+    }
+    .badge-role {
+      background: rgba(13, 66, 128, 0.2);
+      color: #0b2b4f;
+      font-weight: 600;
+      letter-spacing: 0.3px;
+      border-left: 4px solid #1e4a7a;
+    }
+    h1, h2, h3 {
+      font-weight: 600;
+      color: #072140;
+    }
+    h2 i, h3 i {
+      color: #1e5b9e;
+      margin-right: 8px;
+    }
+    .list-icon {
+      color: #0d4b7c;
+      width: 1.8rem;
+      font-size: 1.2rem;
+    }
+    .executive-badge {
+      background: rgba(0, 60, 130, 0.1);
+      border-radius: 50px;
+      padding: 6px 18px;
+      font-weight: 600;
+      color: #003f7f;
+      border: 1px solid rgba(0,70,140,0.3);
+    }
+    .slide-footer {
+      background: rgba(255,255,255,0.2);
+      backdrop-filter: blur(4px);
+      border-top: 1px solid rgba(255,255,255,0.8);
+      color: #1e3a5f;
+      font-size: 0.9rem;
+    }
+    hr {
+      border: 1px solid rgba(0,50,90,0.15);
+    }
+    .container-narrow {
+      max-width: 1300px;
+    }
+    .phase-tag {
+      background: #004080; 
+      color: white; 
+      border-radius: 40px;
+      padding: 4px 16px;
+      font-size: 0.9rem;
+      font-weight: 600;
+      display: inline-block;
+    }
+    .value-highlight {
+      background: rgba(0, 79, 153, 0.05);
+      border-left: 8px solid #0a4e8a;
+    }
+  </style>
+</head>
+<body class="pt-4 pb-5">
+
+<div class="container container-narrow">
+
+  <!-- cover / header slide -->
+  <div class="glass-card mb-5 overflow-hidden">
+    <div class="hero-img-wrapper">
+      <img src="https://images.pexels.com/photos/159306/construction-site-build-construction-work-159306.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="Construction site building">
+    </div>
+    <div class="p-5">
+      <div class="d-flex justify-content-between align-items-start">
+        <div>
+          <span class="badge-role badge fs-6 p-3 mb-3"><i class="fas fa-hard-hat me-2"></i>PROPOSAL · IT SYSTEMS & INFRASTRUCTURE</span>
+          <h1 class="display-4 fw-bold mt-2">Establishment & Management<br>of an Integrated Construction<br>Management System</h1>
+          <p class="lead fs-3 mt-3 text-primary-emphasis"><i class="fas fa-cogs me-2"></i>Proposed Role: IT Systems Developer & Infrastructure Manager</p>
+        </div>
+        <div class="text-end d-none d-md-block">
+          <i class="fas fa-database fa-4x" style="color:#0a4f7a; opacity:0.6;"></i>
+          <p class="small fw-semibold mt-2"><i class="fas fa-map-pin me-1"></i>South Africa</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- slide 1 – executive summary -->
+  <div class="glass-card mb-5">
+    <div class="hero-img-wrapper" style="height:180px;">
+      <img src="https://images.pexels.com/photos/236089/pexels-photo-236089.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="architect and plan">
+    </div>
+    <div class="p-4 p-lg-5">
+      <h2><i class="fas fa-file-alt"></i> 1. Executive Summary</h2>
+      <p class="fw-semibold fs-5">Digitise · secure · automate · scale</p>
+      <div class="row mt-4">
+        <div class="col-md-6">
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-check-circle list-icon"></i> Digitise operations & improve efficiency</li>
+            <li class="mb-2"><i class="fas fa-check-circle list-icon"></i> Protect company data / reduce revenue leakage</li>
+            <li class="mb-2"><i class="fas fa-check-circle list-icon"></i> Automate financial workflows</li>
+            <li class="mb-2"><i class="fas fa-check-circle list-icon"></i> Real-time project visibility</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <ul class="list-unstyled">
+            <li class="mb-2"><i class="fas fa-check-circle list-icon"></i> Accountability & project insight</li>
+            <li class="mb-2"><i class="fas fa-check-circle list-icon"></i> Scalable infrastructure for growth</li>
+          </ul>
+          <div class="value-highlight p-3 mt-3 rounded-4">
+            <i class="fas fa-industry me-2"></i><strong>Not temporary IT support</strong> – this is the establishment of an internal digital infrastructure department, managed in-house for long‑term stability.
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- slide 2 – scope & modules (two columns) -->
+  <div class="glass-card mb-5">
+    <div class="hero-img-wrapper" style="height:170px;">
+      <img src="https://images.pexels.com/photos/380769/pexels-photo-380769.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="construction blueprint">
+    </div>
+    <div class="p-4 p-lg-5">
+      <h2><i class="fas fa-cubes"></i> 2. Scope – integrated system modules</h2>
+      <div class="row g-4 mt-3">
+        <div class="col-md-6">
+          <span class="phase-tag mb-2"><i class="fas fa-play me-1"></i>core (phase 1)</span>
+          <ul class="list-unstyled mt-3">
+            <li><i class="fas fa-tasks list-icon"></i> Project management (construction workflow)</li>
+            <li><i class="fas fa-file-invoice list-icon"></i> Digital quotation & invoice automation</li>
+            <li><i class="fas fa-boxes list-icon"></i> Inventory & supplier tracking</li>
+            <li><i class="fas fa-clipboard-list list-icon"></i> Employee attendance & site logging</li>
+            <li><i class="fas fa-cloud list-icon"></i> Secure cloud storage (contracts & compliance)</li>
+            <li><i class="fas fa-chart-line list-icon"></i> Automated reporting & executive dashboard</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <span class="phase-tag mb-2 bg-secondary"><i class="fas fa-rocket me-1"></i>growth (phase 2)</span>
+          <ul class="list-unstyled mt-3">
+            <li><i class="fas fa-user-clock list-icon"></i> Client portal (login & progress tracking)</li>
+            <li><i class="fas fa-file-upload list-icon"></i> Document upload & approval system</li>
+            <li><i class="fas fa-bell list-icon"></i> Automated payment & milestone reminders</li>
+          </ul>
+          <p class="mt-4"><i class="fas fa-link"></i> <strong>single digital ecosystem</strong> – everything unified.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- slide 3 – phase 1 setup (0–3 months) -->
+  <div class="glass-card mb-5">
+    <div class="hero-img-wrapper" style="height:160px;">
+      <img src="https://images.pexels.com/photos/1216589/pexels-photo-1216589.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="server and network">
+    </div>
+    <div class="p-4 p-lg-5">
+      <h2><i class="fas fa-calendar-alt"></i> 3. Phase 1 – system development & setup (0–3 months)</h2>
+      <div class="row mt-4">
+        <div class="col-md-4">
+          <div class="bg-white bg-opacity-30 p-3 rounded-4 h-100">
+            <i class="fas fa-server fa-2x mb-2" style="color:#003f7f;"></i>
+            <h5>Infrastructure</h5>
+            <ul class="small ps-3">
+              <li>Cloud/on‑prem server config</li>
+              <li>Database architecture</li>
+              <li>Security protocols</li>
+              <li>Backup & recovery</li>
+              <li>Role‑based access control</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bg-white bg-opacity-30 p-3 rounded-4 h-100">
+            <i class="fas fa-code fa-2x mb-2" style="color:#003f7f;"></i>
+            <h5>Development</h5>
+            <ul class="small ps-3">
+              <li>Front‑end UI / back‑end logic</li>
+              <li>DB schema design</li>
+              <li>Quotation→project conversion</li>
+              <li>Invoice automation</li>
+              <li>Reporting engine</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bg-white bg-opacity-30 p-3 rounded-4 h-100">
+            <i class="fas fa-shield-alt fa-2x mb-2" style="color:#003f7f;"></i>
+            <h5>Security & compliance</h5>
+            <ul class="small ps-3">
+              <li>Secure login / MFA ready</li>
+              <li>Data encryption</li>
+              <li>Document protection</li>
+              <li>Granular permissions</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- slide 4 – ongoing responsibilities (daily/weekly/monthly) -->
+  <div class="glass-card mb-5">
+    <div class="hero-img-wrapper" style="height:160px;">
+      <img src="https://images.pexels.com/photos/8348925/pexels-photo-8348925.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="IT engineer">
+    </div>
+    <div class="p-4 p-lg-5">
+      <h2><i class="fas fa-clock"></i> 4. Ongoing responsibilities · daily · weekly · monthly</h2>
+      <p class="mt-2 fw-semibold"><i class="fas fa-user-tie me-2"></i>You are: IT Technician + SysAdmin + DBA + Support & Infrastructure Manager</p>
+      <div class="row mt-3">
+        <div class="col-md-4">
+          <div class="bg-light bg-opacity-25 p-3 rounded-4">
+            <i class="fas fa-sun"></i><strong class="ms-2">Daily</strong>
+            <ul class="mt-2 small">
+              <li>Monitor uptime & performance</li>
+              <li>User support / troubleshooting</li>
+              <li>Backup & server log review</li>
+              <li>Access permissions maintenance</li>
+              <li>Data extraction requests</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bg-light bg-opacity-25 p-3 rounded-4">
+            <i class="fas fa-calendar-week"></i><strong class="ms-2">Weekly</strong>
+            <ul class="mt-2 small">
+              <li>DB optimization & patches</li>
+              <li>Backup verification</li>
+              <li>Security review</li>
+              <li>Report generation</li>
+              <li>Inventory / API checks</li>
+            </ul>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class="bg-light bg-opacity-25 p-3 rounded-4">
+            <i class="fas fa-calendar-alt"></i><strong class="ms-2">Monthly</strong>
+            <ul class="mt-2 small">
+              <li>Executive reporting & analytics</li>
+              <li>System audit & tuning</li>
+              <li>Feature improvements & bug fixes</li>
+              <li>Hardware evaluation</li>
+              <li>Disaster recovery testing</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- slide 5 – maintenance & risk / db admin -->
+  <div class="glass-card mb-5">
+    <div class="hero-img-wrapper" style="height:160px;">
+      <img src="https://images.pexels.com/photos/325229/pexels-photo-325229.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="blueprint and helmet">
+    </div>
+    <div class="p-4 p-lg-5">
+      <div class="row">
+        <div class="col-md-6">
+          <h3><i class="fas fa-exclamation-triangle"></i> System maintenance & risk</h3>
+          <p class="small">Without dedicated manager: unresolved bugs, vulnerabilities, data corruption, broken automation, failed backups.</p>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-wifi"></i> API & server uptime monitoring</li>
+            <li><i class="fas fa-bug"></i> Emergency after‑hours troubleshooting</li>
+            <li><i class="fas fa-database"></i> DB integrity & debugging</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h3><i class="fas fa-chart-pie"></i> Database administration value</h3>
+          <ul class="list-unstyled">
+            <li><i class="fas fa-coins"></i> Financial data aggregation</li>
+            <li><i class="fas fa-chart-bar"></i> Project / supplier analysis</li>
+            <li><i class="fas fa-file-contract"></i> Compliance & audit extraction</li>
+          </ul>
+          <div class="bg-white bg-opacity-50 p-2 rounded-3">
+            <code>“Show revenue per project last 12 months”</code><br>
+            <code>“Supplier payments >R50,000”</code><br>
+            <code>“Employee attendance audit”</code> – <i class="fas fa-bolt"></i> instant
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- slide 6 – why internal & salary range -->
+  <div class="glass-card mb-5">
+    <div class="hero-img-wrapper" style="height:160px;">
+      <img src="https://images.pexels.com/photos/3760067/pexels-photo-3760067.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="construction team">
+    </div>
+    <div class="p-4 p-lg-5">
+      <div class="row">
+        <div class="col-md-6">
+          <h3><i class="fas fa-handshake"></i> Why this role must be internal</h3>
+          <p>Agency retainer R25k–R60k/month or R800–R1500/hr. Internal gives:</p>
+          <ul>
+            <li>Immediate support / direct ownership</li>
+            <li>Faster resolution / business customisation</li>
+            <li>Confidential data protection</li>
+          </ul>
+        </div>
+        <div class="col-md-6">
+          <h3><i class="fas fa-money-bill-wave"></i> Proposed salary range (SA)</h3>
+          <p class="display-6 fw-bold" style="color: #024d8c;">R12,500 – R18,500 <span class="fs-6 fw-normal">/month</span></p>
+          <p class="small">Full‑stack Dev + IT technician + SysAdmin + DBA + Infrastructure manager. Includes after‑hours availability & system complexity.</p>
+          <i class="fas fa-shield"></i> <em>single point of accountability, long‑term savings</em>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- slide 7 – strategic importance & closing -->
+  <div class="glass-card mb-5">
+    <div class="hero-img-wrapper" style="height:180px;">
+      <img src="https://images.pexels.com/photos/5483141/pexels-photo-5483141.jpeg?auto=compress&cs=tinysrgb&w=1260&h=750&dpr=2" alt="modern building construction">
+    </div>
+    <div class="p-4 p-lg-5">
+      <h2><i class="fas fa-chart-simple"></i> 9. Strategic importance to the business</h2>
+      <div class="row mt-3">
+        <div class="col-md-7">
+          <p class="fs-5">Without infrastructure: growth creates chaos.<br>With infrastructure: controlled, profitable growth.</p>
+          <ul class="row">
+            <div class="col-6">
+              <li><i class="fas fa-check-circle text-success"></i> Financial transparency</li>
+              <li><i class="fas fa-check-circle text-success"></i> Reduced leakage</li>
+              <li><i class="fas fa-check-circle text-success"></i> Structured expansion</li>
+            </div>
+            <div class="col-6">
+              <li><i class="fas fa-check-circle text-success"></i> Staff accountability</li>
+              <li><i class="fas fa-check-circle text-success"></i> Client experience</li>
+              <li><i class="fas fa-check-circle text-success"></i> Real‑time insight</li>
+            </div>
+          </ul>
+        </div>
+        <div class="col-md-5 executive-badge p-3 text-center">
+          <i class="fas fa-gem fa-3x" style="color:#003366;"></i>
+          <p class="mt-2 mb-0 fw-semibold">“Building & managing the digital foundation”</p>
+        </div>
+      </div>
+      <hr class="my-4">
+      <div class="text-center fst-italic fs-6">
+        <i class="fas fa-quote-left me-2"></i>This proposal is not about installing software — it is about long-term operational stability, internal ownership, and scalable growth. I offer not just technical support, but ownership of the company’s digital infrastructure.<i class="fas fa-quote-right ms-2"></i>
+      </div>
+      <p class="mt-4 text-end fw-bold"><i class="fas fa-hard-hat"></i> IT Systems Developer & Infrastructure Manager – South Africa</p>
+    </div>
+  </div>
+
+  <!-- footer slide (optional thank you) -->
+  <div class="glass-card p-4 text-center">
+    <i class="fas fa-draw-polygon fa-3x mb-2" style="color:#1a4870;"></i>
+    <h4 class="fw-light">ready to build the digital backbone.</h4>
+    <div class="d-flex justify-content-center gap-4 mt-3">
+      <span><i class="fas fa-cloud"></i> cloud & on‑prem</span>
+      <span><i class="fas fa-lock"></i> encrypted</span>
+      <span><i class="fas fa-chart-gantt"></i> integrated</span>
+    </div>
+  </div>
+
+  <!-- small watermark / page count (optional) -->
+  <div class="text-end mt-3 text-muted small">
+    <i class="fas fa-helmet-safety"></i> proposal · integrated construction management system
+  </div>
+
+</div> <!-- end container -->
+
+<!-- bootstrap js (not strictly needed for layout) -->
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
